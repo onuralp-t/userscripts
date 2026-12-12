@@ -15,3 +15,5 @@ Make blocking accounts easier, reducing numbers of steps required to block.
 Embed media in old reddit, fixing `<image>` type placeholders.
 ## Discard Current Tab
 Manually toggle Chromium/Brave's "Memory Saver" functionality for the current tab by clicking a button added to the right click context menu, or by pinning the extension and clicking the extension icon.
+## Artifical Analysis ATVS column
+Adds a new column to the https://artificialanalysis.ai/leaderboards/models website, creating a metric to track price efficiency of models, taking into account: intelligence, cost per task, subscription subsidy.
